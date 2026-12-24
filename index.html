@@ -40,8 +40,7 @@ nav{gap:8px!important}.nl{display:none}.logo img{width:184px!important}section{p
 .bar{display:block!important;position:sticky;bottom:0;z-index:5;padding:10px 16px max(10px,env(safe-area-inset-bottom));background:rgba(255,242,209,.94);border-top:1px solid #fad88a}
 }
 @media (prefers-reduced-motion:reduce){.spin,.flow,.sheen::after,.glint,.glint img{animation:none}.lift,.zoom img{transition:none}}
-header .glint{opacity:1}header a:hover{color:#ffe0a3}header a.sheen:hover{color:#4a2c08}</style>
-</head>
+header .glint{opacity:1}header a:hover{color:#ffe0a3}header a.sheen:hover{color:#4a2c08}#tt-lien-he:not([hidden]){display:grid}#tt-lien-he [hidden]{display:none}</style></head>
 <body>
 <div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 17px; line-height: 1.62; color: #1c2d66; background: #fff2d1; overflow-x: clip">
 <header style="color: #fff8e6; border-bottom: 3px solid #e9b44c; position: relative; overflow: hidden; background: #4b2d08">
@@ -128,7 +127,6 @@ header .glint{opacity:1}header a:hover{color:#ffe0a3}header a.sheen:hover{color:
 <details open style="padding: 22px 26px; background: linear-gradient(150deg, #fffef8, #ffedbd); border: 1px solid #dda544; border-radius: 22px; box-shadow: 0 24px 70px rgba(140,80,0,0.21); border-radius: 16px; box-shadow: none"><summary style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 18px; font-weight: 600">Sau khi đăng ký thì thế nào?</summary><p style="margin: 10px 0 0; color: #2c3862">Bộ phận tuyển dụng gọi điện, hẹn phỏng vấn và đánh giá năng lực. Ứng viên quản lý được ưu tiên gặp trực tiếp Thu Huyền.</p></details>
 <details open style="padding: 22px 26px; background: linear-gradient(150deg, #fffef8, #ffedbd); border: 1px solid #dda544; border-radius: 22px; box-shadow: 0 24px 70px rgba(140,80,0,0.21); border-radius: 16px; box-shadow: none"><summary style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 18px; font-weight: 600">Chưa có kinh nghiệm có ứng tuyển được không?</summary><p style="margin: 10px 0 0; color: #2c3862">Được, nếu bạn thật sự quyết tâm. Bạn học chương trình nền tảng và được đánh giá lại trước khi nhận khách.</p></details>
 <details open style="padding: 22px 26px; background: linear-gradient(150deg, #fffef8, #ffedbd); border: 1px solid #dda544; border-radius: 22px; box-shadow: 0 24px 70px rgba(140,80,0,0.21); border-radius: 16px; box-shadow: none"><summary style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 18px; font-weight: 600">Tôi muốn về cùng cả đội nhóm?</summary><p style="margin: 10px 0 0; color: #2c3862">Hãy chọn vị trí quản lý khi đăng ký. Quy mô và thành tích đội sẽ được trao đổi khi gặp.</p></details>
-<details open style="padding: 22px 26px; background: linear-gradient(150deg, #fffef8, #ffedbd); border: 1px solid #dda544; border-radius: 22px; box-shadow: 0 24px 70px rgba(140,80,0,0.21); border-radius: 16px; box-shadow: none"><summary style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 18px; font-weight: 600">Thu nhập và hoa hồng tính ra sao?</summary><p style="margin: 10px 0 0; color: #2c3862">[CHÍNH SÁCH THU NHẬP, HOA HỒNG]</p></details>
 </div></div>
 <div class="o2" style="flex: 1.1 1 440px; min-width: 0; padding: 2px; border-radius: 26px; background: linear-gradient(140deg, #c07a10, #fff6d2 28%, #d9962a 55%, #fff1bd 78%, #b56c08); box-shadow: 0 30px 110px rgba(140,80,0,0.19)"><div style="padding: clamp(24px, 4vw, 48px); border-radius: 24px; background: linear-gradient(155deg, #fffdf3, #ffe6a0 90%)">
 <div id="khung-form">
@@ -144,7 +142,7 @@ header .glint{opacity:1}header a:hover{color:#ffe0a3}header a.sheen:hover{color:
 <p style="margin: 0; font-size: 15px; color: #2c3862">Thông tin chỉ dùng để liên hệ tuyển dụng.</p>
 </form></div>
 <div id="khung-xong" hidden><div role="status"><h3 style="margin: 0; font-family: 'Noto Serif Display', 'Playfair Display', Georgia, serif; font-weight: 600; font-size: 32px; line-height: 1.3">Cảm ơn bạn đã đăng ký</h3><p style="margin: 14px 0 0">Bộ phận tuyển dụng sẽ gọi cho bạn theo số điện thoại vừa đăng ký.</p><button type="button" id="lam-lai" style="margin-top: 26px; display: inline-flex; align-items: center; justify-content: center; min-height: 58px; padding: 0 28px; background: rgba(253,236,197,.55); border: 1px solid #ec9513; color: #1c2d66; font-weight: 500; border-radius: 10px; font: inherit; cursor: pointer">Đăng ký thêm người khác</button></div></div>
-<dl style="margin: 30px 0 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 24px; border-top: 1px solid rgba(236,149,19,.4); padding-top: 24px"><dt style="color: #a65d04">Điện thoại</dt><dd style="margin: 0">[SỐ TUYỂN DỤNG]</dd><dt style="color: #a65d04">Văn phòng</dt><dd style="margin: 0">[ĐỊA CHỈ]</dd></dl>
+<dl id="tt-lien-he" hidden style="margin: 30px 0 0; grid-template-columns: auto minmax(0, 1fr); gap: 8px 24px; border-top: 1px solid rgba(236,149,19,.4); padding-top: 24px"><dt style="color: #a65d04" data-tt="sdt">Điện thoại</dt><dd data-tt="sdt" style="margin: 0"></dd><dt style="color: #a65d04" data-tt="dc">Văn phòng</dt><dd data-tt="dc" style="margin: 0"></dd></dl>
 </div></div></div></section>
 <footer style="border-top: 1px solid #fbdc94; background: #fff3d6; color: #2c3862; padding: 34px 0; font-size: 16px"><div style="max-width: 1288px; margin: 0 auto; padding-left: 24px; padding-right: 24px; position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 40px"><span style="display: block"><img src="logo.png" alt="NewstarLand" width="640" height="120" style="display: block; width: 190px; height: auto"></span><a href="#dau-trang" style="padding: 10px 0">Về đầu trang</a></div></footer>
 </div>
@@ -277,6 +275,11 @@ header .glint{opacity:1}header a:hover{color:#ffe0a3}header a.sheen:hover{color:
 }
 </script>
 <script src="cau-hinh.js"></script>
+<script>{
+const sdt=(window.SDT_TUYEN_DUNG||'').trim(),dc=(window.DIA_CHI||'').trim(),o=document.getElementById('tt-lien-he');
+const dat=(k,v)=>o.querySelectorAll('[data-tt='+k+']').forEach(e=>{e.hidden=!v;if(e.tagName==='DD'&&v){if(k==='sdt'){const a=document.createElement('a');a.href='tel:'+v.replace(/[^\d+]/g,'');a.textContent=v;e.replaceChildren(a)}else e.textContent=v}});
+dat('sdt',sdt);dat('dc',dc);o.hidden=!sdt&&!dc;
+}</script>
 <script>{
 songDong(document.getElementById('nen-song'));anhSang(document.getElementById('nen-tia'));
 const $=i=>document.getElementById(i),loi=t=>$('loi').textContent=t;
